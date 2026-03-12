@@ -52,5 +52,3 @@ Backend for a full-stack multi-vendor e-commerce platform. Authentication is han
 5. Integrate messaging between vendors and customers
 
 ---
-
-## Folder Structure (Backend Phase)
